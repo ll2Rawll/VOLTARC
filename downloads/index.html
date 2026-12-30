@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Voltarc | Windows download</title><link rel="stylesheet" href="../style.css"><style>main{max-width:850px!important}h1{font-size:clamp(45px,6vw,76px)}p{margin:20px 0;max-width:65ch}pre{padding:22px;background:#131b1d;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}a{color:var(--green);text-decoration:underline}li{margin:10px 0}.brand{text-decoration:none;margin-bottom:50px}</style></head>
+<body><main class="wrap block">
+<a class="brand" href="../"><img src="../mark.svg" alt="" width="42">VOLTARC</a>
+<h1>Windows download</h1>
+<p>The <a href="../#start">main download button</a> saves one verified ZIP in your browser. To download manually, save these three files in the same folder.</p>
+<ol><li><a download href="Voltarc-Gaming-Windows.zip.001">Voltarc-Gaming-Windows.zip.001</a></li>
+<li><a download href="Voltarc-Gaming-Windows.zip.002">Voltarc-Gaming-Windows.zip.002</a></li>
+<li><a download href="Voltarc-Gaming-Windows.zip.003">Voltarc-Gaming-Windows.zip.003</a></li></ol>
+<p>Open Command Prompt in that folder. Join the files and check the SHA-256 value against <a href="SHA256SUMS">the published checksum</a>.</p>
+<pre>copy /b Voltarc-Gaming-Windows.zip.001+Voltarc-Gaming-Windows.zip.002+Voltarc-Gaming-Windows.zip.003 Voltarc-Gaming-Windows.zip
+certutil -hashfile Voltarc-Gaming-Windows.zip SHA256</pre>
+<p>After verifying, extract the entire archive. Open <strong>Voltarc.exe</strong> and keep the Apps folder next to it. This unsigned Windows x64 preview contains sample games and the PC companion. Xbox installation requires a separate Developer Mode build.</p>
+</main></body></html>

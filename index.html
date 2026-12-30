@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Voltarc — PC games on Xbox</title>
+<meta name="description" content="Explore Voltarc, an independent PC game runtime for Xbox Series X|S Developer Mode. Try the browser demo, watch the walkthrough, or download the Windows companion.">
+<meta name="theme-color" content="#080d0e">
+<meta property="og:title" content="Voltarc — PC games on Xbox">
+<meta property="og:description" content="Explore the dashboard, game library and Windows companion.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ll2rawll.github.io/VOLTARC/">
+<meta property="og:image" content="https://ll2rawll.github.io/VOLTARC/media/home.png">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="media/04.jpg" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.7 22.6c.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.6.3 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.3.8 1 .8 2.1v3.3c0 .3.2.7.8.6A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></symbol>
+<symbol id="pad" viewBox="0 0 24 24"><path d="M7 5c-2.4 0-3.9 2.7-5 7-1.8 8.9.9 9.2 5.7 3.6h8.6c4.8 5.6 7.5 5.3 5.7-3.6-1.1-4.3-2.6-7-5-7l-5 .8zm.3 3.3v4.1m-2.1-2h4.2m6.1.8h.1M18 9h.1"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<a class="skip" href="#overview">Skip navigation</a>
+<main>
+<section class="splash" id="overview">
+  <div class="panorama" aria-hidden="true">
+    <img class="show" src="media/04.jpg" alt="" fetchpriority="high">
+    <img data-src="media/00.jpg" alt=""><img data-src="media/02.jpg" alt=""><img data-src="media/01.jpg" alt="">
+  </div>
+  <header class="wrap">
+    <a class="brand" href="#overview"><img src="mark.svg" width="49" height="36" alt="">VOLTARC</a>
+    <nav aria-label="Site"><a href="#overview" aria-current="page">Overview</a><a href="#explore">Features</a><a href="#start">Get started</a></nav>
+    <a class="git" href="https://github.com/ll2Rawll/VOLTARC"><svg><use href="#git"/></svg>GitHub<svg><use href="#out"/></svg></a>
+  </header>
+  <div class="wrap stage">
+    <div class="pitch">
+      <div class="eyebrow"><i></i> Xbox Series X|S <b></b> Developer Mode</div>
+      <h1>PC games.<br><em>On Xbox.</em></h1>
+      <p>Explore an open-source runtime for Xbox Developer Mode and manage your games from a Windows PC.</p>
+      <div class="ctas">
+        <a class="btn prime download" href="#start"><svg><use href="#windows"/></svg>Download for Windows</a>
+        <a class="btn ghost" href="demo/"><svg><use href="#pad"/></svg>Try the demo</a>
+      </div>
+      <div class="sub">Windows x64 <span>·</span> 28 MB <span>·</span> Preview v0.2.72</div>
+    </div>
+  </div>
+  <div class="wrap footline">
+    <button class="watch" aria-haspopup="dialog"><span class="movie"><img alt="" src="media/home.png"><span><svg><use href="#play"/></svg></span></span>
+      <span>Watch the walkthrough<small>Xbox &amp; PC <b>·</b> 0:30</small></span>
+    </button>
+    <div class="scenes" role="group" aria-label="Featured game artwork">
+      <div class="current"><small><span id="count">01</span> / 04</small><strong id="scene" aria-live="polite">Wildspire</strong></div>
+      <button aria-label="Previous artwork" class="previous round"><svg><use href="#arrow"/></svg></button>
+      <button aria-label="Next artwork" class="next round"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+<section id="explore" class="wrap block">
+  <div class="kicker">Inside Voltarc</div>
+  <h2>From couch to desktop.</h2>
+  <div class="tour">
+    <div class="views" role="group" aria-label="Preview a screen">
+      <button aria-pressed="true" data-view="home" data-alt="Xbox Home with Wildspire and the recent games grid"><span>01</span><div>Xbox dashboard<p>Use the D-pad to move through recent games. Press Y for details or RB for the full library.</p></div></button>
+      <button aria-pressed="false" data-view="library" data-alt="A twelve-game library with Signal selected"><span>02</span><div>Game library<p>Search by title, filter by drive and keep your favorites close.</p></div></button>
+      <button aria-pressed="false" data-view="pc-library" data-alt="Kage selected in the Windows companion"><span>03</span><div>PC companion<p>Browse installed games, issue console commands and check logs from Windows.</p></div></button>
+      <button aria-pressed="false" data-view="pc-performance" data-alt="Performance graph with simulated frame data"><span>04</span><div>Performance<p>Follow frame timing and inspect the underlying counters as a game runs.</p></div></button>
+    </div>
+    <figure><button class="zoom" aria-label="Enlarge screenshot" aria-haspopup="dialog"><img id="shot" width="1440" height="810" src="media/home.png" alt="Xbox Home with Wildspire and the recent games grid"><svg><use href="#out"/></svg></button><figcaption>Preview shown with sample games and data.</figcaption></figure>
+  </div>
+</section>
+<section id="start" class="start">
+  <div class="wrap block">
+    <div class="kicker">Get started</div>
+    <h2>Choose your setup.</h2>
+    <div class="options">
+      <article><svg><use href="#windows"/></svg><h3>Windows preview</h3>
+        <p>Extract the whole ZIP and open <strong>Voltarc.exe</strong>. Choose Xbox dashboard or PC demo to explore offline. The unsigned x64 package includes its runtime.</p>
+        <a class="btn prime download" href="downloads/"><svg><use href="#down"/></svg>Download for Windows</a>
+        <a class="textlink" href="downloads/SHA256SUMS">SHA-256 checksum <svg><use href="#out"/></svg></a>
+      </article>
+      <article><svg><use href="#pad"/></svg><h3>Xbox Series X|S</h3>
+        <p>The console host requires Developer Mode, a Linux build and a matching development certificate. Hardware testing is pending. No Xbox installer or games are included.</p>
+        <a class="btn ghost" href="https://github.com/ll2Rawll/VOLTARC/blob/main/BUILD.md#build-for-xbox">Xbox build guide <svg><use href="#out"/></svg></a>
+      </article>
+    </div>
+    <details><summary>Can I try it without installing anything?</summary><p>Yes. <a href="demo/">Open the browser demo</a> and use the arrow keys, a gamepad or touch. It uses fictional titles and cannot launch games or connect to a console.</p></details>
+    <details><summary>How do I connect my PC?</summary><p>Open Tools in a running Xbox build and enter the displayed IP address in PC companion. Use a trusted local network. To transfer your own files, open the web address shown in Tools.</p></details>
+    <details><summary>Which PC games work?</summary><p>Compatibility varies. No games have been verified on physical Xbox hardware for this release. See the <a href="https://github.com/ll2Rawll/VOLTARC/blob/main/docs/title-matrix.md">compatibility list</a> for recorded results.</p></details>
+  </div>
+</section>
+</main>
+<footer class="wrap"><a href="#overview" class="brand"><img src="mark.svg" width="32" height="24" alt="">VOLTARC</a>
+<p>Independent project. Unaffiliated with Microsoft or Xbox.</p><a href="https://github.com/ll2Rawll/VOLTARC/blob/main/LICENSE">License</a><a href="https://github.com/ll2Rawll/VOLTARC/issues">Issues</a></footer>
+<dialog id="viewer" aria-label="Voltarc preview"><button class="close round" aria-label="Close preview"><svg><use href="#x"/></svg></button>
+<video controls playsinline muted preload="none" poster="media/home.png" src="media/Voltarc-Web.mp4" aria-label="Silent walkthrough of Voltarc Home, Library and the Windows companion"></video><img class="detail" hidden alt=""></dialog>
+<div id="status" role="status" hidden></div>
+<noscript><p><a href="media/Voltarc-Web.mp4">Watch the video</a> or <a href="downloads/">download Voltarc</a>.</p></noscript>
+</body>
+</html>
